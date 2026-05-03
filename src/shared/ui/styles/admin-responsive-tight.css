@@ -1,0 +1,80 @@
+    @media (max-width: 420px) {
+      .admin-title-wrap h2 {
+        font-size: 20px;
+      }
+
+      .tab {
+        font-size: 10.5px;
+      }
+
+      .product-editor-header,
+      .category-editor-header {
+        gap: 12px;
+      }
+
+      .product-editor-close,
+      .category-editor-close {
+        width: 40px;
+        min-width: 40px;
+        padding: 0;
+      }
+
+      .product-editor-close .btn-content,
+      .category-editor-close .btn-content {
+        gap: 0;
+      }
+
+      .product-editor-close .btn-content span:last-child,
+      .category-editor-close .btn-content span:last-child {
+        display: none;
+      }
+
+      .field-label,
+      .admin-toggle-label {
+        gap: 7px;
+      }
+
+      .ui-icon {
+        width: 16px;
+        height: 16px;
+      }
+
+      .form-actions {
+        grid-template-columns: 1fr;
+      }
+
+      .form-actions .btn:only-child {
+        width: 100%;
+      }
+
+      #productsTableBody .admin-table-row {
+        grid-template-columns: 84px minmax(0, 1fr);
+        gap: 10px 12px;
+      }
+
+      #productsTableBody .admin-table-cell--image {
+        grid-column: 1;
+        grid-row: 1 / span 4;
+      }
+
+      #productsTableBody .admin-table-cell--name,
+      #productsTableBody .admin-table-cell--price,
+      #productsTableBody .admin-table-cell--category {
+        grid-column: 2;
+      }
+
+      #productsTableBody .admin-table-cell--status {
+        grid-column: 1 / -1;
+      }
+
+      #productsTableBody .admin-table-cell--actions {
+        grid-column: 1 / -1;
+      }
+
+      #productsTableBody .admin-table-cell--image img {
+        max-width: 84px;
+        height: 84px;
+      }
+    }
+
+    /* ===== LEGACY LAYOUT RESPONSIVE ===== */

@@ -1,0 +1,83 @@
+﻿    .categories-list {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .category-card {
+      display: grid;
+      gap: var(--space-md);
+      padding: var(--space-md);
+      border: 1px solid var(--admin-border);
+      border-radius: 18px;
+      background: var(--admin-surface);
+      box-shadow: var(--admin-shadow);
+    }
+
+    .category-card-main {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      min-width: 0;
+    }
+
+    .category-card-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      background: rgba(45, 108, 255, 0.08);
+      font-size: 1.6rem;
+      flex: 0 0 auto;
+    }
+
+    .category-card-copy {
+      display: grid;
+      gap: var(--space-xs);
+      min-width: 0;
+    }
+
+    .category-card-copy h5 {
+      margin: 0;
+      font-size: 17px;
+      color: var(--admin-text);
+    }
+
+    .category-card-copy p {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--admin-text-soft);
+    }
+
+    .category-card-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .category-card-stat {
+      display: grid;
+      gap: 4px;
+      padding: 12px;
+      border-radius: 14px;
+      background: #f8fafc;
+      border: 1px solid var(--admin-border);
+    }
+
+    .category-card-stat span {
+      font-size: 12px;
+      color: var(--admin-text-soft);
+      font-weight: 700;
+    }
+
+    .category-card-stat strong {
+      font-size: 18px;
+      color: var(--admin-text);
+    }
+
+    .category-card-actions {
+      justify-content: flex-start;
+    }
+
